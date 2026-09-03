@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kasra AI Academy</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:tahoma,Arial;
+}
+
+body{
+
+background:
+radial-gradient(circle at top right,#744cff55,transparent 35%),
+radial-gradient(circle at bottom left,#ff38c855,transparent 35%),
+#050816;
+
+color:white;
+min-height:100vh;
+
+}
+
+
+.hidden{
+display:none!important;
+}
+
+
+.container{
+
+width:92%;/
+max-width:1200px;
+margin:auto;
+
+}
+
+
+/* کارت ورود */
+
+.login{
+
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:20px;
+
+}
+
+
+.card{
+
+background:#11172bee;
+
+border:1px solid #ffffff18;
+
+border-radius:35px;
+
+padding:40px 30px;
+
+width:100%;
+max-width:430px;
+
+text-align:center;
+
+box-shadow:0 30px 80px #000;
+
+}
+
+
+
+.logo{
+
+width:90px;
+height:90px;
+
+margin:auto;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:45px;
+
+border-radius:30px;
+
+background:
+linear-gradient(135deg,#705cff,#df3cff);
+
+}
+
+
+
+h1{
+
+margin-top:25px;
+
+}
+
+
+
+p{
+
+color:#aab2c9;
+
+line-height:2;
+
+margin:15px 0;
+
+}
+
+
+
+.input{
+
+width:100%;
+
+padding:15px;
+
+margin:8px 0;
+
+background:#080d1c;
+
+border:1px solid #ffffff20;
+
+border-radius:15px;
+
+color:white;
+
+}
+
+
+
+.btn{
+
+width:100%;
+
+padding:15px;
+
+border:0;
+
+border-radius:15px;
+
+background:
+linear-gradient(135deg,#705cff,#db3cff);
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+margin-top:10px;
+
+}
+
+
+/* هدر */
+
+
+header{
+
+height:75px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 5%;
+
+background:#080d1ccc;
+
+backdrop-filter:blur(15px);
+
+}
+
+
+
+.brand{
+
+display:flex;
+align-items:center;
+gap:10px;
+
+font-weight:bold;
+
+}
+
+
+.brand-icon{
+
+width:45px;
+height:45px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+border-radius:15px;
+
+background:
+linear-gradient(135deg,#705cff,#db3cff);
+
+}
+
+
+.small-btn{
+
+background:#ffffff15;
+
+border:0;
+
+color:white;
+
+padding:10px 15px;
+
+border-radius:12px;
+
+cursor:pointer;
+
+}
+
+
+
+/* صفحه اصلی */
+
+
+.hero{
+
+margin-top:40px;
+
+padding:50px;
+
+border-radius:35px;
+
+background:
+linear-gradient(135deg,#151d3b,#0b1022);
+
+}
+
+
+.hero h2{
+
+font-size:38px;
+
+line-height:1.7;
+
+}
+
+
+.gradient{
+
+background:
+linear-gradient(90deg,#8b7cff,#ed4cff);
+
+-webkit-background-clip:text;
+
+color:transparent;
+
+}
+
+
+.courses{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:20px;
+
+margin-top:25px;
+
+}
+
+
+.course{
+
+background:#11172a;
+
+padding:20px;
+
+border-radius:25px;
+
+border:1px solid #ffffff15;
+
+}
+
+
+.cover{
+
+height:150px;
+
+border-radius:20px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:60px;
+
+background:
+linear-gradient(135deg,#303eea,#c735c9);
+
+}
+
+
+</style>
+
+</head>
+
+
+<body><!-- صفحه ورود -->
+
+<section id="login" class="login">
+
+<div class="card">
+
+<div class="logo">
+🤖
+</div>
+
+<h1>
+Kasra AI Academy
+</h1>
+
+<p>
+آموزش هوش مصنوعی رایگان
+</p>
+
+
+<input id="name"
+class="input"
+placeholder="نام">
+
+
+<input id="family"
+class="input"
+placeholder="نام خانوادگی">
+
+
+
+<button class="btn" onclick="enterSite()">
+
+ورود به آکادمی 🚀
+
+</button>
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- صفحه اصلی -->
+
+
+<section id="home" class="hidden">
+
+
+<header>
+
+
+<div class="brand">
+
+<div class="brand-icon">
+🤖
+</div>
+
+Kasra AI Academy
+
+</div>
+
+
+
+<button class="small-btn" onclick="adminLogin()">
+
+⚙️ پنل مدیریت
+
+</button>
+
+
+</header>
+
+
+
+<div class="container">
+
+
+<section class="hero">
+
+
+<h2>
+
+سلام
+
+<span id="userName" class="gradient"></span>
+
+👋
+
+<br>
+
+آماده یادگیری هوش مصنوعی هستی؟
+
+</h2>
+
+
+<p>
+
+دوره‌های رایگان را ببین و مهارت کسب کن.
+
+</p>
+
+
+</section>
+
+
+
+<h2 style="margin-top:40px">
+
+🎓 دوره‌های آموزشی
+
+</h2>
+
+
+<div id="courses" class="courses">
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- صفحه دوره -->
+
+
+<section id="coursePage" class="hidden">
+
+
+<header>
+
+<div class="brand">
+
+<div class="brand-icon">
+🤖
+</div>
+
+Kasra AI Academy
+
+</div>
+
+
+</header>
+
+
+
+
+<div class="container" style="padding:40px 0">
+
+
+<button class="small-btn"
+onclick="goHome()">
+
+← بازگشت
+
+</button>
+
+
+
+<h1 id="courseTitle"></h1>
+
+<p id="courseDesc"></p>
+
+
+
+<div style="
+background:#0b1020;
+padding:20px;
+border-radius:25px;
+margin-top:20px;
+">
+
+
+<video id="video"
+controls
+style="
+width:100%;
+border-radius:20px;
+">
+
+</video>
+
+
+<h3 id="videoTitle">
+انتخاب جلسه
+</h3>
+
+
+</div>
+
+
+
+<div id="sessions">
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- ورود مدیریت -->
+
+
+<section id="adminLogin"
+class="login hidden">
+
+
+<div class="card">
+
+
+<div class="logo">
+🔐
+</div>
+
+
+<h1>
+مدیریت
+</h1>
+
+
+<input
+id="adminPass"
+class="input"
+type="password"
+placeholder="رمز مدیریت">
+
+
+<button class="btn"
+onclick="checkAdmin()">
+
+ورود
+
+</button>
+
+
+</div>
+
+
+</section><!-- پنل مدیریت -->
+
+<section id="admin" class="hidden">
+
+
+<header>
+
+<div class="brand">
+
+<div class="brand-icon">
+⚙️
+</div>
+
+Kasra AI Academy Admin
+
+</div>
+
+
+<button class="small-btn" onclick="goHome()">
+
+بازگشت
+
+</button>
+
+
+</header>
+
+
+
+<div class="container" style="padding:40px 0">
+
+
+
+<div style="
+background:#11172a;
+padding:25px;
+border-radius:25px;
+">
+
+
+<h2>
+➕ ساخت دوره جدید
+</h2>
+
+
+<input
+id="courseName"
+class="input"
+placeholder="نام دوره">
+
+
+<input
+id="courseInfo"
+class="input"
+placeholder="توضیحات دوره">
+
+
+<button class="btn"
+onclick="addCourse()">
+
+ساخت دوره
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+<div style="
+background:#11172a;
+padding:25px;
+border-radius:25px;
+margin-top:25px;
+">
+
+
+<h2>
+🎬 افزودن ویدیو
+</h2>
+
+
+
+<select id="courseSelect"
+class="input">
+
+</select>
+
+
+
+<input
+id="sessionName"
+class="input"
+placeholder="نام جلسه">
+
+
+
+<h3>
+📁 آپلود مستقیم از گوشی
+</h3>
+
+
+<input
+id="videoFile"
+class="input"
+type="file"
+accept="video/*">
+
+
+
+<h3 style="margin-top:15px">
+یا
+</h3>
+
+
+<h3>
+🔗 لینک ویدیو
+</h3>
+
+
+<input
+id="videoUrl"
+class="input"
+placeholder="لینک ویدیو MP4">
+
+
+
+<button class="btn"
+onclick="addVideo()">
+
+افزودن جلسه
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div style="
+background:#11172a;
+padding:25px;
+border-radius:25px;
+margin-top:25px;
+">
+
+
+<h2>
+📚 لیست دوره‌ها
+</h2>
+
+
+<div id="adminCourses">
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- پیام پایان -->
+
+
+<div id="celebrate"
+class="hidden"
+style="
+position:fixed;
+inset:0;
+display:flex;
+justify-content:center;
+align-items:center;
+pointer-events:none;
+">
+
+
+<div style="
+background:#19b86b;
+padding:25px 35px;
+border-radius:20px;
+font-size:22px;
+">
+
+جلسه را با موفقیت پشت سر گذاشتی 🎉
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+let data =
+JSON.parse(
+localStorage.getItem("KasraAI")
+)
+||
+{
+courses:[]
+};
+
+
+
+function save(){
+
+localStorage.setItem(
+"KasraAI",
+JSON.stringify(data)
+);
+
+}
+
+
+
+function enterSite(){
+
+let name =
+document.getElementById("name").value;
+
+
+if(!name){
+
+alert("نام را وارد کن");
+
+return;
+
+}
+
+
+document.getElementById("login")
+.classList.add("hidden");
+
+
+document.getElementById("home")
+.classList.remove("hidden");
+
+
+document.getElementById("userName")
+.innerHTML=name;
+
+
+showCourses();
+
+}
+
+
+
+
+function showCourses(){
+
+let box =
+document.getElementById("courses");
+
+
+box.innerHTML="";
+
+
+data.courses.forEach((c,i)=>{
+
+
+box.innerHTML+=`
+
+<div class="course">
+
+
+<div class="cover">
+🤖
+</div>
+
+
+<h3>
+${c.name}
+</h3>
+
+
+<p>
+${c.info}
+</p>
+
+
+<button class="btn"
+onclick="openCourse(${i})">
+
+شروع دوره
+
+</button>
+
+
+</div>
+
+`;
+
+
+});
+
+
+}
+function openCourse(i){
+
+let c=data.courses[i];
+
+
+document.getElementById("home")
+.classList.add("hidden");
+
+
+document.getElementById("coursePage")
+.classList.remove("hidden");
+
+
+
+document.getElementById("courseTitle")
+.innerHTML=c.name;
+
+
+document.getElementById("courseDesc")
+.innerHTML=c.info;
+
+
+
+let box=document.getElementById("sessions");
+
+box.innerHTML="";
+
+
+
+c.sessions.forEach((s,x)=>{
+
+
+box.innerHTML+=`
+
+<div style="
+background:#11172a;
+padding:15px;
+border-radius:15px;
+margin-top:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+">
+
+
+<span>
+جلسه ${x+1}
+<br>
+${s.name}
+</span>
+
+
+<button class="small-btn"
+onclick="playVideo(${i},${x})">
+
+▶️ دیدن
+
+</button>
+
+
+</div>
+
+`;
+
+
+});
+
+
+}
+
+
+
+
+function playVideo(course,session){
+
+
+let s =
+data.courses[course].sessions[session];
+
+
+
+let player =
+document.getElementById("video");
+
+
+player.src=s.url;
+
+
+document.getElementById("videoTitle")
+.innerHTML=s.name;
+
+
+
+player.play();
+
+
+
+if(session ==
+data.courses[course].sessions.length-1){
+
+
+setTimeout(()=>{
+
+finishCourse();
+
+},3000);
+
+
+}
+
+
+}
+
+
+
+
+function goHome(){
+
+document.getElementById("coursePage")
+.classList.add("hidden");
+
+
+document.getElementById("home")
+.classList.remove("hidden");
+
+}
+
+
+
+
+
+function adminLogin(){
+
+let pass =
+prompt("رمز مدیریت را وارد کنید");
+
+
+if(pass==="Kasrahmk"){
+
+
+document.getElementById("home")
+.classList.add("hidden");
+
+
+document.getElementById("admin")
+.classList.remove("hidden");
+
+
+loadAdmin();
+
+
+}
+
+else{
+
+alert("رمز اشتباه است");
+
+}
+
+
+}
+
+
+
+
+
+function addCourse(){
+
+
+let name =
+document.getElementById("courseName").value;
+
+
+let info =
+document.getElementById("courseInfo").value;
+
+
+
+if(!name){
+
+alert("نام دوره را وارد کنید");
+
+return;
+
+}
+
+
+
+data.courses.push({
+
+name:name,
+
+info:info,
+
+sessions:[]
+
+});
+
+
+
+save();
+
+
+loadAdmin();
+
+
+showCourses();
+
+
+}
+
+
+
+
+function addVideo(){
+
+
+
+let c =
+document.getElementById("courseSelect").value;
+
+
+
+let title =
+document.getElementById("sessionName").value;
+
+
+
+let file =
+document.getElementById("videoFile").files[0];
+
+
+
+let link =
+document.getElementById("videoUrl").value.trim();
+
+
+
+let source="";
+
+
+
+if(file){
+
+source =
+URL.createObjectURL(file);
+
+}
+
+else if(link){
+
+source=link;
+
+}
+
+else{
+
+alert("ویدیو انتخاب نشده");
+
+return;
+
+}
+
+
+
+
+data.courses[c].sessions.push({
+
+name:title,
+
+url:source
+
+});
+
+
+
+save();
+
+
+loadAdmin();
+
+
+alert("جلسه اضافه شد 🎬");
+
+
+}
+
+
+
+
+
+function loadAdmin(){
+
+
+let select =
+document.getElementById("courseSelect");
+
+
+select.innerHTML="";
+
+
+
+data.courses.forEach((c,i)=>{
+
+
+select.innerHTML+=`
+
+<option value="${i}">
+${c.name}
+</option>
+
+`;
+
+});
+
+
+
+let box =
+document.getElementById("adminCourses");
+
+
+box.innerHTML="";
+
+
+
+data.courses.forEach(c=>{
+
+
+box.innerHTML+=`
+
+<div style="
+background:#080d1c;
+padding:15px;
+border-radius:15px;
+margin-top:10px;
+">
+
+
+${c.name}
+
+<br>
+
+${c.sessions.length}
+جلسه
+
+
+</div>
+
+`;
+
+
+});
+
+
+}
+
+
+
+
+function finishCourse(){
+
+
+document.getElementById("celebrate")
+.classList.remove("hidden");
+
+
+
+for(let i=0;i<60;i++){
+
+
+let x=document.createElement("div");
+
+
+x.style.position="fixed";
+
+x.style.top="-20px";
+
+x.style.left=Math.random()*100+"%";
+
+x.style.width="10px";
+
+x.style.height="25px";
+
+
+x.style.background=
+[
+"red",
+"yellow",
+"blue",
+"green",
+"purple"
+]
+[Math.floor(Math.random()*5)];
+
+
+
+x.style.animation=
+"fall 3s linear";
+
+
+document.body.appendChild(x);
+
+
+}
+
+
+
+setTimeout(()=>{
+
+
+document.getElementById("celebrate")
+.classList.add("hidden");
+
+
+},4000);
+
+
+}
+
+
+
+
+</script>
+
+</body>
+
+</html>
