@@ -4,11 +4,15 @@
 <head>
 
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kasra AI Academy</title>
+<title>Tekido Life</title>
+
 
 <style>
+
+/* تنظیمات اصلی */
 
 *{
 box-sizing:border-box;
@@ -17,62 +21,64 @@ padding:0;
 font-family:tahoma,Arial;
 }
 
+
 body{
 
 background:
-radial-gradient(circle at top right,#744cff55,transparent 35%),
-radial-gradient(circle at bottom left,#ff38c855,transparent 35%),
-#050816;
+radial-gradient(circle at top right,#ff7b0055,transparent 35%),
+radial-gradient(circle at bottom left,#00c6ff55,transparent 35%),
+#080b14;
 
 color:white;
+
 min-height:100vh;
 
 }
 
 
 .hidden{
+
 display:none!important;
+
 }
+
 
 
 .container{
 
-width:92%;/
+width:92%;
 max-width:1200px;
 margin:auto;
 
 }
 
 
-/* کارت ورود */
 
-.login{
+/* هدر */
 
-height:100vh;
+header{
+
+height:75px;
+
 display:flex;
+
 align-items:center;
-justify-content:center;
-padding:20px;
 
-}
+justify-content:space-between;
 
+padding:0 5%;
 
-.card{
+background:#080b14dd;
 
-background:#11172bee;
+backdrop-filter:blur(15px);
 
-border:1px solid #ffffff18;
+position:sticky;
 
-border-radius:35px;
+top:0;
 
-padding:40px 30px;
+z-index:10;
 
-width:100%;
-max-width:430px;
-
-text-align:center;
-
-box-shadow:0 30px 80px #000;
+border-bottom:1px solid #ffffff15;
 
 }
 
@@ -80,41 +86,168 @@ box-shadow:0 30px 80px #000;
 
 .logo{
 
-width:90px;
-height:90px;
+font-size:22px;
 
-margin:auto;
+font-weight:bold;
 
 display:flex;
+
 align-items:center;
+
+gap:10px;
+
+}
+
+
+.logo-icon{
+
+width:45px;
+height:45px;
+
+border-radius:15px;
+
+display:flex;
+
+align-items:center;
+
 justify-content:center;
 
-font-size:45px;
+font-size:25px;
+
+background:
+linear-gradient(135deg,#ff8a00,#ff0055);
+
+}
+
+
+
+/* دکمه سه خط */
+
+.menu-btn{
+
+font-size:30px;
+
+background:none;
+
+border:0;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+
+
+/* منوی باز شونده */
+
+
+.side-menu{
+
+position:fixed;
+
+top:0;
+
+right:-300px;
+
+width:280px;
+
+height:100vh;
+
+background:#111827;
+
+padding:30px 20px;
+
+transition:.3s;
+
+z-index:20;
+
+box-shadow:-20px 0 50px #000;
+
+}
+
+
+.side-menu.active{
+
+right:0;
+
+}
+
+
+
+.side-menu h2{
+
+margin-bottom:25px;
+
+}
+
+
+
+.side-menu button{
+
+width:100%;
+
+padding:15px;
+
+margin:8px 0;
+
+border:0;
+
+border-radius:15px;
+
+background:#ffffff12;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+
+
+/* صفحه ورود */
+
+
+.login{
+
+height:100vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:20px;
+
+}
+
+
+
+.card{
+
+width:100%;
+max-width:430px;
+
+background:#111827;
+
+padding:35px;
 
 border-radius:30px;
 
-background:
-linear-gradient(135deg,#705cff,#df3cff);
+text-align:center;
+
+border:1px solid #ffffff15;
+
+box-shadow:0 30px 80px #000;
 
 }
 
 
 
-h1{
+.big-icon{
 
-margin-top:25px;
-
-}
-
-
-
-p{
-
-color:#aab2c9;
-
-line-height:2;
-
-margin:15px 0;
+font-size:70px;
 
 }
 
@@ -128,13 +261,13 @@ padding:15px;
 
 margin:8px 0;
 
-background:#080d1c;
+background:#080b14;
+
+color:white;
 
 border:1px solid #ffffff20;
 
 border-radius:15px;
-
-color:white;
 
 }
 
@@ -151,7 +284,7 @@ border:0;
 border-radius:15px;
 
 background:
-linear-gradient(135deg,#705cff,#db3cff);
+linear-gradient(135deg,#ff8a00,#ff0055);
 
 color:white;
 
@@ -164,233 +297,89 @@ margin-top:10px;
 }
 
 
-/* هدر */
-
-
-header{
-
-height:75px;
-
-display:flex;
-
-justify-content:space-between;
-
-align-items:center;
-
-padding:0 5%;
-
-background:#080d1ccc;
-
-backdrop-filter:blur(15px);
-
-}
-
-
-
-.brand{
-
-display:flex;
-align-items:center;
-gap:10px;
-
-font-weight:bold;
-
-}
-
-
-.brand-icon{
-
-width:45px;
-height:45px;
-
-display:flex;
-align-items:center;
-justify-content:center;
-
-border-radius:15px;
-
-background:
-linear-gradient(135deg,#705cff,#db3cff);
-
-}
-
-
-.small-btn{
-
-background:#ffffff15;
-
-border:0;
-
-color:white;
-
-padding:10px 15px;
-
-border-radius:12px;
-
-cursor:pointer;
-
-}
-
-
-
-/* صفحه اصلی */
-
-
-.hero{
-
-margin-top:40px;
-
-padding:50px;
-
-border-radius:35px;
-
-background:
-linear-gradient(135deg,#151d3b,#0b1022);
-
-}
-
-
-.hero h2{
-
-font-size:38px;
-
-line-height:1.7;
-
-}
-
-
-.gradient{
-
-background:
-linear-gradient(90deg,#8b7cff,#ed4cff);
-
--webkit-background-clip:text;
-
-color:transparent;
-
-}
-
-
-.courses{
-
-display:grid;
-
-grid-template-columns:
-repeat(auto-fit,minmax(260px,1fr));
-
-gap:20px;
-
-margin-top:25px;
-
-}
-
-
-.course{
-
-background:#11172a;
-
-padding:20px;
-
-border-radius:25px;
-
-border:1px solid #ffffff15;
-
-}
-
-
-.cover{
-
-height:150px;
-
-border-radius:20px;
-
-display:flex;
-
-align-items:center;
-
-justify-content:center;
-
-font-size:60px;
-
-background:
-linear-gradient(135deg,#303eea,#c735c9);
-
-}
-
 
 </style>
 
 </head>
 
 
-<body><!-- صفحه ورود -->
+<body>
 
-<section id="login" class="login">
+
+<!-- ورود کاربر -->
+
+
+<section id="loginPage" class="login">
+
 
 <div class="card">
 
-<div class="logo">
-🤖
+
+<div class="big-icon">
+
+🎬
+
 </div>
 
+
 <h1>
-Kasra AI Academy
+Tekido Life
 </h1>
 
+
 <p>
-آموزش هوش مصنوعی رایگان
+به چنل نیما تکیدو خوش آمدید
 </p>
 
 
-<input id="name"
+
+<input 
+id="userName"
 class="input"
-placeholder="نام">
-
-
-<input id="family"
-class="input"
-placeholder="نام خانوادگی">
+placeholder="نام شما">
 
 
 
-<button class="btn" onclick="enterSite()">
+<button 
+class="btn"
+onclick="enterSite()">
 
-ورود به آکادمی 🚀
+ورود به سایت 🚀
 
 </button>
 
 
+
 </div>
+
 
 </section>
 
 
 
+<!-- سایت اصلی -->
 
-<!-- صفحه اصلی -->
 
-
-<section id="home" class="hidden">
+<section id="mainPage" class="hidden">
 
 
 <header>
 
 
-<div class="brand">
+<div class="logo">
 
-<div class="brand-icon">
-🤖
+<div class="logo-icon">
+T
 </div>
 
-Kasra AI Academy
+Tekido Life
 
 </div>
 
 
+<button class="menu-btn" onclick="openMenu()">
 
-<button class="small-btn" onclick="adminLogin()">
-
-⚙️ پنل مدیریت
+☰
 
 </button>
 
@@ -398,133 +387,219 @@ Kasra AI Academy
 </header>
 
 
+<!-- منو -->
 
-<div class="container">
 
-
-<section class="hero">
+<div id="menu" class="side-menu">
 
 
 <h2>
-
-سلام
-
-<span id="userName" class="gradient"></span>
-
-👋
-
-<br>
-
-آماده یادگیری هوش مصنوعی هستی؟
-
+Tekido Life
 </h2>
 
 
-<p>
+<button onclick="home()">
+🏠 خانه
+</button>
 
-دوره‌های رایگان را ببین و مهارت کسب کن.
+
+<button onclick="showVideos()">
+🎬 ویدیوها
+</button>
+
+
+<button onclick="showChat()">
+💬 چت ناشناس
+</button>
+
+
+<button onclick="showSupport()">
+🆘 پشتیبانی
+</button>
+
+
+<button onclick="adminLogin()">
+⚙️ پنل مدیریت
+</button>
+
+
+
+</div>
+
+
+
+<main class="container">
+
+
+<div style="
+margin-top:40px;
+padding:40px;
+background:#111827;
+border-radius:30px;
+">
+
+
+<h1>
+
+به Tekido Life خوش آمدید 🎉
+
+</h1>
+
+
+<p style="
+margin-top:15px;
+color:#aaa;
+line-height:2;
+">
+
+آخرین ویدیوها و اخبار نیما تکیدو را اینجا دنبال کنید.
 
 </p>
 
 
+</div>
+
+
+</main>
+
+
+</section>
+<!-- بخش ویدیوها -->
+
+<section id="videosPage" class="hidden container" style="padding:40px 0;">
+
+
+<h1>
+🎬 ویدیوهای نیما تکیدو
+</h1>
+
+
+<div id="videoList" style="
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+margin-top:25px;
+">
+
+</div>
+
+
 </section>
 
 
 
-<h2 style="margin-top:40px">
 
-🎓 دوره‌های آموزشی
 
+<!-- بخش اخبار -->
+
+<section id="newsPage" class="hidden container" style="padding:40px 0;">
+
+
+<h1>
+📰 اخبار روز Tekido Life
+</h1>
+
+
+<div id="newsList" style="
+margin-top:25px;
+">
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- بخش چت ناشناس -->
+
+
+<section id="chatPage" class="hidden container" style="padding:40px 0;">
+
+
+<div style="
+background:#111827;
+padding:25px;
+border-radius:25px;
+">
+
+
+<h2>
+💬 چت ناشناس
 </h2>
 
 
-<div id="courses" class="courses">
-
-</div>
-
-
-
-</div>
-
-
-</section>
+<p>
+پیام خود را ارسال کنید. نام شما نمایش داده نمی‌شود.
+</p>
 
 
 
-
-
-<!-- صفحه دوره -->
-
-
-<section id="coursePage" class="hidden">
-
-
-<header>
-
-<div class="brand">
-
-<div class="brand-icon">
-🤖
-</div>
-
-Kasra AI Academy
-
-</div>
-
-
-</header>
+<textarea
+id="anonymousMessage"
+class="input"
+style="height:120px;"
+placeholder="پیام شما..."></textarea>
 
 
 
+<button class="btn" onclick="sendAnonymous()">
 
-<div class="container" style="padding:40px 0">
-
-
-<button class="small-btn"
-onclick="goHome()">
-
-← بازگشت
+ارسال پیام
 
 </button>
 
 
 
-<h1 id="courseTitle"></h1>
+</div>
 
-<p id="courseDesc"></p>
 
+</section>
+
+
+
+
+
+
+<!-- بخش پشتیبانی -->
+
+
+<section id="supportPage" class="hidden container" style="padding:40px 0;">
 
 
 <div style="
-background:#0b1020;
-padding:20px;
+background:#111827;
+padding:25px;
 border-radius:25px;
-margin-top:20px;
 ">
 
 
-<video id="video"
-controls
-style="
-width:100%;
-border-radius:20px;
-">
-
-</video>
+<h2>
+🆘 پشتیبانی
+</h2>
 
 
-<h3 id="videoTitle">
-انتخاب جلسه
-</h3>
+<p>
+برای ارتباط با ما پیام بگذارید.
+</p>
 
 
-</div>
+<textarea
+id="supportMessage"
+class="input"
+style="height:120px;"
+placeholder="متن پیام..."></textarea>
 
 
 
-<div id="sessions">
+<button class="btn" onclick="sendSupport()">
 
-</div>
+ارسال به پشتیبانی
+
+</button>
 
 
 
@@ -537,66 +612,74 @@ border-radius:20px;
 
 
 
-<!-- ورود مدیریت -->
+
+<!-- پنل ورود مدیریت -->
 
 
-<section id="adminLogin"
-class="login hidden">
+<section id="adminLoginPage" class="hidden login">
 
 
 <div class="card">
 
 
-<div class="logo">
+<div class="big-icon">
 🔐
 </div>
 
 
-<h1>
-مدیریت
-</h1>
+<h2>
+ورود مدیریت
+</h2>
+
 
 
 <input
-id="adminPass"
-class="input"
+id="adminPassword"
 type="password"
+class="input"
 placeholder="رمز مدیریت">
 
 
-<button class="btn"
-onclick="checkAdmin()">
+
+<button class="btn" onclick="checkAdmin()">
 
 ورود
 
 </button>
 
 
+
 </div>
 
 
-</section><!-- پنل مدیریت -->
+</section>
 
-<section id="admin" class="hidden">
+
+
+
+
+
+<!-- پنل مدیریت -->
+
+
+<section id="adminPage" class="hidden">
 
 
 <header>
 
-<div class="brand">
+<div class="logo">
 
-<div class="brand-icon">
+<div class="logo-icon">
 ⚙️
 </div>
 
-Kasra AI Academy Admin
+مدیریت Tekido Life
 
 </div>
 
 
-<button class="small-btn" onclick="goHome()">
-
-بازگشت
-
+<button class="menu-btn" onclick="home()">
+×
 </button>
 
 
@@ -604,54 +687,13 @@ Kasra AI Academy Admin
 
 
 
-<div class="container" style="padding:40px 0">
-
-
-
-<div style="
-background:#11172a;
-padding:25px;
-border-radius:25px;
-">
-
-
-<h2>
-➕ ساخت دوره جدید
-</h2>
-
-
-<input
-id="courseName"
-class="input"
-placeholder="نام دوره">
-
-
-<input
-id="courseInfo"
-class="input"
-placeholder="توضیحات دوره">
-
-
-<button class="btn"
-onclick="addCourse()">
-
-ساخت دوره
-
-</button>
-
-
-</div>
-
-
-
-
+<div class="container" style="padding:40px 0;">
 
 
 <div style="
-background:#11172a;
+background:#111827;
 padding:25px;
 border-radius:25px;
-margin-top:25px;
 ">
 
 
@@ -660,24 +702,11 @@ margin-top:25px;
 </h2>
 
 
-
-<select id="courseSelect"
-class="input">
-
-</select>
-
-
-
 <input
-id="sessionName"
+id="videoTitle"
 class="input"
-placeholder="نام جلسه">
+placeholder="عنوان ویدیو">
 
-
-
-<h3>
-📁 آپلود مستقیم از گوشی
-</h3>
 
 
 <input
@@ -688,30 +717,18 @@ accept="video/*">
 
 
 
-<h3 style="margin-top:15px">
-یا
-</h3>
-
-
-<h3>
-🔗 لینک ویدیو
-</h3>
-
-
 <input
-id="videoUrl"
+id="videoLink"
 class="input"
-placeholder="لینک ویدیو MP4">
+placeholder="یا لینک ویدیو">
 
 
 
-<button class="btn"
-onclick="addVideo()">
+<button class="btn" onclick="addVideo()">
 
-افزودن جلسه
+ثبت ویدیو
 
 </button>
-
 
 
 </div>
@@ -720,10 +737,8 @@ onclick="addVideo()">
 
 
 
-
-
 <div style="
-background:#11172a;
+background:#111827;
 padding:25px;
 border-radius:25px;
 margin-top:25px;
@@ -731,51 +746,52 @@ margin-top:25px;
 
 
 <h2>
-📚 لیست دوره‌ها
+📰 ثبت اطلاعیه و خبر
 </h2>
 
 
-<div id="adminCourses">
+<input
+id="newsTitle"
+class="input"
+placeholder="عنوان خبر">
+
+
+
+<textarea
+id="newsText"
+class="input"
+placeholder="متن خبر"
+style="height:120px;"></textarea>
+
+
+
+<button class="btn" onclick="addNews()">
+
+انتشار خبر
+
+</button>
+
 
 </div>
 
 
-</div>
 
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-<!-- پیام پایان -->
-
-
-<div id="celebrate"
-class="hidden"
-style="
-position:fixed;
-inset:0;
-display:flex;
-justify-content:center;
-align-items:center;
-pointer-events:none;
-">
 
 
 <div style="
-background:#19b86b;
-padding:25px 35px;
-border-radius:20px;
-font-size:22px;
+background:#111827;
+padding:25px;
+border-radius:25px;
+margin-top:25px;
 ">
 
-جلسه را با موفقیت پشت سر گذاشتی 🎉
+
+<h2>
+💬 پیام‌های کاربران
+</h2>
+
+
+<div id="messagesBox">
 
 </div>
 
@@ -784,178 +800,246 @@ font-size:22px;
 
 
 
-<script>
+</div>
 
 
-let data =
+</section><script>
+
+
+// دیتابیس داخل مرورگر
+
+let database =
 JSON.parse(
-localStorage.getItem("KasraAI")
+localStorage.getItem("tekidoLife")
 )
 ||
 {
-courses:[]
+
+users:[],
+
+videos:[],
+
+news:[],
+
+messages:[]
+
 };
+
+
 
 
 
 function save(){
 
 localStorage.setItem(
-"KasraAI",
-JSON.stringify(data)
+"tekidoLife",
+JSON.stringify(database)
 );
 
 }
 
 
 
+
+
+// ورود کاربر
+
+
 function enterSite(){
 
+
 let name =
-document.getElementById("name").value;
+document.getElementById("userName").value.trim();
+
 
 
 if(!name){
 
-alert("نام را وارد کن");
+alert("لطفاً نام را وارد کنید");
 
 return;
 
 }
 
 
-document.getElementById("login")
+
+database.users.push({
+
+name:name,
+
+date:new Date().toLocaleString("fa-IR")
+
+});
+
+
+save();
+
+
+
+document.getElementById("loginPage")
 .classList.add("hidden");
 
 
-document.getElementById("home")
+
+document.getElementById("mainPage")
 .classList.remove("hidden");
 
 
-document.getElementById("userName")
-.innerHTML=name;
 
+loadNews();
 
-showCourses();
+loadVideos();
+
 
 }
 
 
 
 
-function showCourses(){
-
-let box =
-document.getElementById("courses");
 
 
-box.innerHTML="";
+// باز کردن منو
 
 
-data.courses.forEach((c,i)=>{
+function openMenu(){
+
+document.getElementById("menu")
+.classList.toggle("active");
+
+}
 
 
-box.innerHTML+=`
-
-<div class="course">
 
 
-<div class="cover">
-🤖
-</div>
+
+function hideAll(){
 
 
-<h3>
-${c.name}
-</h3>
+let pages=[
+
+"videosPage",
+
+"newsPage",
+
+"chatPage",
+
+"supportPage",
+
+"adminLoginPage",
+
+"adminPage"
+
+];
 
 
-<p>
-${c.info}
-</p>
 
+pages.forEach(id=>{
 
-<button class="btn"
-onclick="openCourse(${i})">
-
-شروع دوره
-
-</button>
-
-
-</div>
-
-`;
-
+document.getElementById(id)
+.classList.add("hidden");
 
 });
 
 
 }
-function openCourse(i){
-
-let c=data.courses[i];
 
 
-document.getElementById("home")
-.classList.add("hidden");
 
 
-document.getElementById("coursePage")
+
+
+function home(){
+
+
+hideAll();
+
+
+document.getElementById("mainPage")
 .classList.remove("hidden");
 
 
-
-document.getElementById("courseTitle")
-.innerHTML=c.name;
-
-
-document.getElementById("courseDesc")
-.innerHTML=c.info;
+document.getElementById("menu")
+.classList.remove("active");
 
 
 
-let box=document.getElementById("sessions");
+loadNews();
+
+loadVideos();
+
+}
+
+
+
+
+
+// نمایش ویدیوها
+
+
+function showVideos(){
+
+hideAll();
+
+
+document.getElementById("videosPage")
+.classList.remove("hidden");
+
+
+loadVideos();
+
+}
+
+
+
+
+
+
+function loadVideos(){
+
+
+let box =
+document.getElementById("videoList");
+
+
+if(!box)return;
+
 
 box.innerHTML="";
 
 
 
-c.sessions.forEach((s,x)=>{
+database.videos.forEach(v=>{
 
 
 box.innerHTML+=`
 
 <div style="
-background:#11172a;
+background:#111827;
 padding:15px;
-border-radius:15px;
-margin-top:12px;
-display:flex;
-justify-content:space-between;
-align-items:center;
+border-radius:20px;
 ">
 
 
-<span>
-جلسه ${x+1}
-<br>
-${s.name}
-</span>
+<video 
+controls
+style="
+width:100%;
+border-radius:15px;
+">
+
+<source src="${v.url}">
+
+</video>
 
 
-<button class="small-btn"
-onclick="playVideo(${i},${x})">
-
-▶️ دیدن
-
-</button>
+<h3>
+${v.title}
+</h3>
 
 
 </div>
 
 `;
-
 
 });
 
@@ -965,128 +1049,106 @@ onclick="playVideo(${i},${x})">
 
 
 
-function playVideo(course,session){
 
 
-let s =
-data.courses[course].sessions[session];
+// اخبار
 
 
-
-let player =
-document.getElementById("video");
+function loadNews(){
 
 
-player.src=s.url;
+let box =
+document.getElementById("newsList");
 
 
-document.getElementById("videoTitle")
-.innerHTML=s.name;
+if(!box)return;
 
 
-
-player.play();
+box.innerHTML="";
 
 
 
-if(session ==
-data.courses[course].sessions.length-1){
+database.news
+.slice()
+.reverse()
+.forEach(n=>{
 
 
-setTimeout(()=>{
+box.innerHTML+=`
 
-finishCourse();
+<div style="
+background:#111827;
+padding:20px;
+border-radius:20px;
+margin-top:15px;
+">
 
-},3000);
+
+<h3>
+${n.title}
+</h3>
+
+
+<p>
+${n.text}
+</p>
+
+
+<small>
+${n.date}
+</small>
+
+
+</div>
+
+`;
+
+});
 
 
 }
 
 
-}
 
 
 
 
-function goHome(){
 
-document.getElementById("coursePage")
-.classList.add("hidden");
+// چت ناشناس
 
 
-document.getElementById("home")
+function showChat(){
+
+hideAll();
+
+
+document.getElementById("chatPage")
 .classList.remove("hidden");
 
 }
 
 
 
+function sendAnonymous(){
 
 
-function adminLogin(){
-
-let pass =
-prompt("رمز مدیریت را وارد کنید");
-
-
-if(pass==="Kasrahmk"){
-
-
-document.getElementById("home")
-.classList.add("hidden");
-
-
-document.getElementById("admin")
-.classList.remove("hidden");
-
-
-loadAdmin();
-
-
-}
-
-else{
-
-alert("رمز اشتباه است");
-
-}
-
-
-}
+let msg =
+document.getElementById("anonymousMessage")
+.value.trim();
 
 
 
-
-
-function addCourse(){
-
-
-let name =
-document.getElementById("courseName").value;
-
-
-let info =
-document.getElementById("courseInfo").value;
+if(!msg)return;
 
 
 
-if(!name){
+database.messages.push({
 
-alert("نام دوره را وارد کنید");
+type:"ناشناس",
 
-return;
+text:msg,
 
-}
-
-
-
-data.courses.push({
-
-name:name,
-
-info:info,
-
-sessions:[]
+date:new Date().toLocaleString("fa-IR")
 
 });
 
@@ -1095,10 +1157,12 @@ sessions:[]
 save();
 
 
-loadAdmin();
+
+alert("پیام ارسال شد");
 
 
-showCourses();
+document.getElementById("anonymousMessage")
+.value="";
 
 
 }
@@ -1106,17 +1170,124 @@ showCourses();
 
 
 
+
+
+// پشتیبانی
+
+
+function showSupport(){
+
+
+hideAll();
+
+
+document.getElementById("supportPage")
+.classList.remove("hidden");
+
+
+}
+
+
+
+function sendSupport(){
+
+
+let msg =
+document.getElementById("supportMessage")
+.value.trim();
+
+
+
+database.messages.push({
+
+type:"پشتیبانی",
+
+text:msg,
+
+date:new Date().toLocaleString("fa-IR")
+
+});
+
+
+
+save();
+
+
+alert("ارسال شد");
+
+
+}
+
+
+// =================
+// پنل مدیریت
+// =================
+
+
+function adminLogin(){
+
+
+hideAll();
+
+
+document.getElementById("adminLoginPage")
+.classList.remove("hidden");
+
+
+}
+
+
+
+
+
+function checkAdmin(){
+
+
+let pass =
+document.getElementById("adminPassword").value;
+
+
+
+if(pass==="Kasrahmk"){
+
+
+hideAll();
+
+
+document.getElementById("adminPage")
+.classList.remove("hidden");
+
+
+loadMessages();
+
+
+}
+
+else{
+
+
+alert("رمز اشتباه است");
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+// افزودن ویدیو
+
+
 function addVideo(){
 
 
-
-let c =
-document.getElementById("courseSelect").value;
-
-
-
 let title =
-document.getElementById("sessionName").value;
+document.getElementById("videoTitle").value.trim();
 
 
 
@@ -1126,30 +1297,39 @@ document.getElementById("videoFile").files[0];
 
 
 let link =
-document.getElementById("videoUrl").value.trim();
+document.getElementById("videoLink").value.trim();
 
 
 
-let source="";
+let url="";
 
 
+
+// اگر فایل انتخاب شده باشد
 
 if(file){
 
-source =
-URL.createObjectURL(file);
+
+url=URL.createObjectURL(file);
+
 
 }
 
+
+// اگر لینک وارد شده باشد
+
 else if(link){
 
-source=link;
+
+url=link;
+
 
 }
 
 else{
 
-alert("ویدیو انتخاب نشده");
+
+alert("فایل یا لینک ویدیو را وارد کنید");
 
 return;
 
@@ -1158,11 +1338,13 @@ return;
 
 
 
-data.courses[c].sessions.push({
+database.videos.push({
 
-name:title,
+title:title,
 
-url:source
+url:url,
+
+date:new Date().toLocaleString("fa-IR")
 
 });
 
@@ -1171,10 +1353,12 @@ url:source
 save();
 
 
-loadAdmin();
+alert("ویدیو اضافه شد 🎬");
 
 
-alert("جلسه اضافه شد 🎬");
+document.getElementById("videoTitle").value="";
+
+document.getElementById("videoLink").value="";
 
 
 }
@@ -1183,130 +1367,146 @@ alert("جلسه اضافه شد 🎬");
 
 
 
-function loadAdmin(){
 
 
-let select =
-document.getElementById("courseSelect");
+// افزودن خبر
 
 
-select.innerHTML="";
+function addNews(){
 
 
 
-data.courses.forEach((c,i)=>{
+let title =
+document.getElementById("newsTitle")
+.value.trim();
 
 
-select.innerHTML+=`
 
-<option value="${i}">
-${c.name}
-</option>
+let text =
+document.getElementById("newsText")
+.value.trim();
 
-`;
+
+
+
+if(!title || !text){
+
+alert("اطلاعات خبر کامل نیست");
+
+return;
+
+}
+
+
+
+database.news.push({
+
+title:title,
+
+text:text,
+
+date:new Date().toLocaleString("fa-IR")
 
 });
 
 
 
+save();
+
+
+
+alert("خبر منتشر شد 📰");
+
+
+
+document.getElementById("newsTitle").value="";
+
+document.getElementById("newsText").value="";
+
+
+
+}
+
+
+
+
+
+
+
+
+// نمایش پیام‌ها در مدیریت
+
+
+function loadMessages(){
+
+
 let box =
-document.getElementById("adminCourses");
+document.getElementById("messagesBox");
+
 
 
 box.innerHTML="";
 
 
 
-data.courses.forEach(c=>{
+if(database.messages.length===0){
+
+
+box.innerHTML=
+`
+<p>
+هنوز پیامی وجود ندارد.
+</p>
+`;
+
+
+return;
+
+}
+
+
+
+database.messages.forEach(m=>{
 
 
 box.innerHTML+=`
 
 <div style="
-background:#080d1c;
+background:#080b14;
 padding:15px;
 border-radius:15px;
 margin-top:10px;
 ">
 
 
-${c.name}
+<strong>
 
-<br>
+${m.type}
 
-${c.sessions.length}
-جلسه
+</strong>
+
+
+<p>
+${m.text}
+</p>
+
+
+<small>
+
+${m.date}
+
+</small>
+
 
 
 </div>
 
+
 `;
 
 
+
 });
-
-
-}
-
-
-
-
-function finishCourse(){
-
-
-document.getElementById("celebrate")
-.classList.remove("hidden");
-
-
-
-for(let i=0;i<60;i++){
-
-
-let x=document.createElement("div");
-
-
-x.style.position="fixed";
-
-x.style.top="-20px";
-
-x.style.left=Math.random()*100+"%";
-
-x.style.width="10px";
-
-x.style.height="25px";
-
-
-x.style.background=
-[
-"red",
-"yellow",
-"blue",
-"green",
-"purple"
-]
-[Math.floor(Math.random()*5)];
-
-
-
-x.style.animation=
-"fall 3s linear";
-
-
-document.body.appendChild(x);
-
-
-}
-
-
-
-setTimeout(()=>{
-
-
-document.getElementById("celebrate")
-.classList.add("hidden");
-
-
-},4000);
 
 
 }
@@ -1315,6 +1515,7 @@ document.getElementById("celebrate")
 
 
 </script>
+
 
 </body>
 
